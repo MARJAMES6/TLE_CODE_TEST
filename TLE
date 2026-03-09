@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
+
+
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            background-color: white;
+
+
+
+            html ::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            html ::-webkit-scrollbar-thumb {
+                background-color: #8E1616;
+                border-radius: 10px;
+            }
+
+            html ::-webkit-scrollbar {
+                width: 6px;
+            }
+
+
+
+
+            @media screen and (max-width: 510px) {
+
+                .DivCake {
+
+
+                    width: 50%;
+                    float: right;
+                    padding-top: 15%;
+
+
+
+
+                }
+
+                .DivDesc {
+
+                    background-color: white;
+                    width: 49%;
+                    float: left;
+                    border: solid, grey, 3.5px;
+                    border-radius: 10%;
+                    margin-top: 15%;
+                    padding-top: 2.5%;
+                    padding-left: .6%;
+                    padding-right: .6%;
+
+
+
+                }
+
+
+                .Text1 {
+
+                    font-family: "Henny Penny", system-ui;
+                    font-size: 150%;
+                    color: gold;
+
+
+                }
+
+                .Text2 {
+
+                    font-size: 80%;
+                    color: black;
+
+
+
+
+                }
+
+                .Text3 {
+                
+                font-size: 120%;
+                color: white;
+                font-family: "Henny Penny", system-ui;
+                color: gold;
+                border: solid, grey, 3.5px;
+                background-color: white;
+                width: 45%;
+                height: 6vh;
+                padding-top: 2%;
+                border-radius: 10%;
+            
+                
+                
+                
+                
+                }
+                .Text4 {
+                
+                font-size: 120%;
+                color: white;
+                font-family: "Henny Penny", system-ui;
+                color: gold;
+                border: solid, grey, 3.5px;
+                background-color: white;
+                width: 65%;
+                height: 6vh;
+                padding-top: 1.5%;
+                border-radius: 10%;
+                
+                
+                
+                
+                
+                }
+
+                
+
+
+
+                .Cake {
+
+
+                    width: 87%;
+                    height: 28vh;
+                    border-radius: 20%;
+                    border: solid, grey, 5px;
+
+
+                }
+
+                .HEADER {
+
+
+                    height: 8.9vh;
+                    margin-bottom: 3%;
+                    background-color: #daf0c2;
+
+
+
+                }
+
+                .TOP {
+
+                    background-image: url("https://scontent.fmnl4-3.fna.fbcdn.net/v/t39.30808-6/648922142_977710955208364_1465521433721546963_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeFTTDiwIkZ3WHekFLp5iBQt-92cJxoXv_b73ZwnGhe_9ge_krSMnbKZTyj2P8lmztBB9E6sUhURWqh54654iCe8&_nc_ohc=Am2yvfC6Le8Q7kNvwHQVQgO&_nc_oc=AdlpRZwRliJ4KRgC6alHdh_PUQhHIZew2GnSU3cHFZzOoAQNi_nx44rUlE1ztQ2S9bg51DFFe6ImLoXboP1y-MCU&_nc_zt=23&_nc_ht=scontent.fmnl4-3.fna&_nc_gid=QIfH4HNzPSCz9pWJe3-kdQ&_nc_ss=8&oh=00_AfyO4pTWGiBrkzd_pKVean-klArHljOgUffw8d8bvuGkpw&oe=69B20DB0");
+                    width: 100%;
+                    height: 50vh;
+                    margin-bottom: 3%;
+                    padding-left: 2%;
+
+
+                }
+
+
+                .Vid {
+
+
+                    height: 45vh;
+                    margin-bottom: 3%;
+                    background-color: #daf0c2;
+                    padding-top: 3.5%;
+
+
+
+                }
+
+                .Text2 {}
+
+                .YtVideo {
+
+                    width: 85%;
+                    height: 32vh;
+                    border: solid, grey, 4px;
+                    border-radius: 3%;
+
+
+                }
+
+
+                .Ingredients {
+
+
+
+                    margin-bottom: 3%;
+                    background-color: #FFAE7D;
+                    margin-top: 5%;
+                    height: 45vh;
+                    width: 100%;
+                    padding-left: 6%;
+                    padding-right: 6%;
+                    padding-top: 6%;
+
+
+
+
+                }
+
+                .IngredientsPic {
+
+
+                    float: right;
+                    width: 40%;
+                    height: 30vh;
+                    border-radius: 20%;
+                    border: solid, grey, 3px;
+
+
+
+                }
+
+                .ProcedurePic {
+
+
+                    float: left;
+                    width: 40%;
+                    height: 30vh;
+                    border-radius: 20%;
+                    border: solid, grey, 3px;
+
+
+
+                }
+
+
+
+
+                .Procedure {
+
+
+                    height: 40vh;
+                    margin-bottom: 3%;
+                    background-color: #FFA954;
+
+
+
+
+                }
+
+                .Credits {
+
+
+                    =
+                    margin-bottom: 30%;
+                    background-color: #daf0c2;
+                    padding-top: 3.2%;
+                    padding-bottom: 5%;
+
+
+
+
+                }
+
+                .Img1{
+                width:70%;
+                height:20%;
+                border-radius: 20%;
+                border: solid, grey, 3px;
+                }
+
+               .Img2{
+               width:30%;
+               height:30%;
+                border-radius: 20%;
+                border: solid, grey, 3px;
+               }
+
+            .Img3{
+            width:30%;
+            height:30%;
+            border-radius: 20%;
+            border: solid, grey, 3px;
+            }
+
+
+
+            }
+    </style>
+</head>
+
+
+
+
+<body>
+
+    <div class="HEADER">
+        <nav class="navbar fixed-top bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav">
+                        <a class="nav-link active" aria-current="page" href="#2">Video Procedure</a>
+                        <a class="nav-link" href="#3">Ingredients list</a>
+                        <a class="nav-link" href="#3">Recipe</a>
+                        <a class="nav-link active" aria-current="page" href="#4">Credits</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="TOP">
+        <center>
+            <div class="DivDesc">
+
+                <h1 class="Text1"> <b>fourteen karat cake</b> </h1>
+
+                <p class=Text2> Famously characterized by a tangy, creamy, and sweet cream cheese frosting that
+                    complements the earthy flavor of the
+                    carrots </p>
+
+            </div>
+
+            <div class="DivCake">
+
+
+
+
+                <img src = "https://i.pinimg.com/736x/ff/af/44/ffaf440309dae8d0507e7d10af89b95a.jpg" class = "Cake">
+
+
+
+            </div>
+        </center>
+    </div>
+
+
+
+
+
+
+    <div class="Vid" id = "2">
+
+        <center>
+            <h1 class="Text3"> <b>Video reference</b> </h1>
+            <a href="https://youtu.be/XEXXy2l9LI4?si=h38oD2DTXQuu6Pxs">
+                <img src = "https://scontent.fmnl4-2.fna.fbcdn.net/v/t39.30808-6/649499408_978455798467213_1200002178657971165_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeFHgM_WCKbaDe-GD9H-bBIxpor2c05UWu6mivZzTlRa7g6Qu407QnSSbA01xNP5eCrFCvYH7jjMO5bvovQ8uruz&_nc_ohc=D9sjPQetM9kQ7kNvwGdAPLY&_nc_oc=AdnT61ZOjJT4I2WAvlaevWOFXlSJyvj1l8OwTmV7RLKfWgkPY0bC8VTnpPmelPn581bdfmIm0HMH-sNofOYFbdiz&_nc_zt=23&_nc_ht=scontent.fmnl4-2.fna&_nc_gid=9qcdjmo5UTKqrnmyu2wnaA&_nc_ss=8&oh=00_AfxFz3kTVNuFzn-b3U6ysVe6F1i6NoaiGahpJbSv3jIMCg&oe=69B31038" class = "YtVideo">
+            </a>
+        </center>
+
+    </div>
+
+
+
+
+
+    <div class="Ingredients" id = "3">
+<center>
+<h1 class="Text4"> <b>Ingredients & Recipe</b> </h1>
+</center>
+
+        <a href="https://docs.google.com/document/d/1nRGRHO8bM4INBQ6VSA6JEvt7byyKmMzPbZpZFWgfwlM/edit?usp=sharing">
+            <img src = "https://scontent.fmnl8-5.fna.fbcdn.net/v/t39.30808-6/649266219_979269745052485_4370799956079516764_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeG6yg29lMtQH5cr9Rqk-k0zoDwSojjPweWgPBKiOM_B5fu9nINvm6pzywnDVAcVXSULNkhneLWsu-mN6DGBxL1h&_nc_ohc=WHW9qlYxAmcQ7kNvwFuEuNt&_nc_oc=AdkxZ3PAk-LQSP31gLRAWh6-A9kD2Ulm3Gl8Gdbn38taztIqx-6hS6qsAE6erXif_BE&_nc_zt=23&_nc_ht=scontent.fmnl8-5.fna&_nc_gid=f11ofHTdOVS7w1XzOB-p0Q&_nc_ss=8&oh=00_AfxNHkNwVFpwZ8kt9NLvziVvQ5sQ83_NUXO924AQYMFA3A&oe=69B49A16" class = "IngredientsPic">
+        </a>
+
+
+
+        <a href="https://docs.google.com/document/d/1EVSK0vpo_cUkM1c04mp-d1zz8K-nh4uEtmCa1CK-C2w/edit?usp=sharing">
+            <img src = "https://scontent.fmnl8-1.fna.fbcdn.net/v/t39.30808-6/648540394_979270408385752_2662929189885348365_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeGoHtXGZ-UxEuOgvhj0OO2ChxEg2KazC2-HESDYprMLb9DVKu-lcBv-bkbkwJisYb-6lXr9JjWN5S9-5Qzuzpl-&_nc_ohc=K-ai_R2mccsQ7kNvwEV99pH&_nc_oc=AdmXevPssUZEAFXyZQPX6dEce3UqyzeqeXsbZuWp9VK-nqPL7G52Ff4r6_uSw7F9hgU&_nc_zt=23&_nc_ht=scontent.fmnl8-1.fna&_nc_gid=UYWT3A0H55eMUARE6dLEWQ&_nc_ss=8&oh=00_AfwSJb5NwFrLXns-uDzFbanBmOA4rRX6zjKcOrDdrGXk1Q&oe=69B473D5" class = "ProcedurePic">
+
+        </a>
+
+    </div>
+
+
+
+
+    <div class="Credits" id = "4">
+
+        <center>
+ 
+<h1 class="Text4"> <b>Groupmates picture</b> </h1>
+
+<img src = "https://scontent.fmnl4-7.fna.fbcdn.net/v/t39.30808-6/649133425_979407795038680_7047023188905078230_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHIGuXjrfyd3Cztt55emdf_d98hPHIT56l33yE8chPnqdleYbcqSOD6qcvL7nTsHkjQcX5Qn3desqyvt8UoE64v&_nc_ohc=mbmWqa44SswQ7kNvwFI4gVr&_nc_oc=AdmqUnq2XHuxoP8J-yVXCdbJPDZ0xKLJFW6IGE8V_csLECmg_aJNsA46p4XqstF5hHwqGO8itisYQij6VRuJEmax&_nc_zt=23&_nc_ht=scontent.fmnl4-7.fna&_nc_gid=_raflmDs0N-PDF4Fm9-PCg&_nc_ss=8&oh=00_AfxZFk_n9CIFqRlCpTf-BmG5p5AnsWGKEP6BE-XzlYjC6w&oe=69B4BD77" class = "Img1">
+
+<img src = "https://scontent.fmnl4-3.fna.fbcdn.net/v/t39.30808-6/649546245_979407711705355_5625169781680398473_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHhNGMY3jU3davgUEKk9C4ILeeTvBmogHct55O8GaiAd0YRVHh6jr0J5eJM8_jfXH1ZEgRLeFUAFAHD_swnz_tp&_nc_ohc=YTMNUUdC_dsQ7kNvwE8QwEI&_nc_oc=AdkVQctyDRJ5YR6nhU4qct2wTA-xGnazQw1cSZ22G8Bu0AN1TqZ-fWzEcAz0v-7DAd0MPmOrX3_ZifZ3-Annm_Bv&_nc_zt=23&_nc_ht=scontent.fmnl4-3.fna&_nc_gid=k-dX0HjynI8apf1HZw7Exg&_nc_ss=8&oh=00_Afz3tmq051U_sBrzp4i7QObM3tUTFBAPw70w89JLGJd0jw&oe=69B4AA3B" class = "Img2">
+
+<img src = "https://scontent.fmnl4-4.fna.fbcdn.net/v/t39.30808-6/649882266_979407751705351_5615207434844219305_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFTKhz_L_rodA66PYFQ9KkTRA4XW_YINVREDhdb9gg1VBmrosa9FbUT4u5pvP_8zkH0dX5VOne-hTnk7RyquySb&_nc_ohc=g3Hh9fvc3l0Q7kNvwF5jUa7&_nc_oc=AdnbflEV8xrsFnqtxhVh5dc5luEoJimfJBdpovuLA9Wkj-ZBMGSUrmE7j2G97EEgX5Od9necxa1LOeC8thndqaLv&_nc_zt=23&_nc_ht=scontent.fmnl4-4.fna&_nc_gid=e5-rJsAZ01X91QkSMIjrog&_nc_ss=8&oh=00_AfxClBLKZoA6S5dS5ez2ZQ4CzILps43Vj-y7wwrCMl-Dzg&oe=69B4C613" class = "Img3">
+
+
+        </center>
+
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+</body>
+
+</html>
